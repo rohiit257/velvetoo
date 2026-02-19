@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvetto | Luxury Cakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-transition"></div>
+    <header>
+      <div class="container navbar">
+        <a href="index.html" class="brand gold-text" data-transition>Velvetto</a>
+        <nav class="nav-links">
+          <a class="nav-link active" href="index.html" data-transition>Home</a>
+          <a class="nav-link" href="shop.html" data-transition>Shop</a>
+          <a class="nav-link" href="product.html" data-transition>Product</a>
+          <a class="nav-link" href="cart.html" data-transition>Cart</a>
+          <a class="nav-link" href="signin.html" data-transition>Sign In</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="open-cart" class="btn btn-outline">Cart <span id="cart-count">0</span></button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="cart-drawer" id="cart-drawer">
+      <button id="close-cart" class="close-drawer">&times;</button>
+      <h3 class="section-title">Your Cart</h3>
+      <div id="drawer-items" class="form-grid"></div>
+      <div class="divider"></div>
+      <p><strong>Subtotal:</strong> <span id="drawer-subtotal">₹0</span></p>
+      <a href="checkout.html" data-transition><button class="btn btn-primary">Proceed to Checkout</button></a>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-wrap">
+          <div class="hero-content animate-up">
+            <span class="badge">Artisanal Luxury Boutique</span>
+            <h1>Indulge in <span class="gold-text">Elegance</span> Crafted for Grand Celebrations</h1>
+            <p>
+              Premium handcrafted cakes for every celebration, curated with couture-style finishing,
+              imported ingredients, and personalized design storytelling.
+            </p>
+            <div class="hero-meta">
+              <div class="hero-meta-card glass-card">
+                <strong>4.9/5</strong>
+                <span>Luxury Client Rating</span>
+              </div>
+              <div class="hero-meta-card glass-card">
+                <strong>Same Day</strong>
+                <span>Express City Delivery</span>
+              </div>
+              <div class="hero-meta-card glass-card">
+                <strong>1200+</strong>
+                <span>Designer Cakes Monthly</span>
+              </div>
+            </div>
+            <div class="hero-cta">
+              <a href="shop.html" data-transition><button class="btn btn-primary">Order Now</button></a>
+              <a href="product.html" data-transition><button class="btn btn-outline">Customize Cake</button></a>
+            </div>
+            <div class="hero-flavors">
+              <button class="flavor-chip active" data-hero-img="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1000&q=80" data-hero-title="Rose Velvet Signature">Rose Velvet</button>
+              <button class="flavor-chip" data-hero-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=80" data-hero-title="Chocolate Pearl Luxe">Chocolate Pearl</button>
+              <button class="flavor-chip" data-hero-img="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1000&q=80" data-hero-title="Vanilla Gold Bloom">Vanilla Gold</button>
+              <button class="flavor-chip" data-hero-img="https://images.unsplash.com/photo-1562777717-dc6984f65a63?auto=format&fit=crop&w=1000&q=80" data-hero-title="Butterscotch Marble">Butterscotch</button>
+            </div>
+          </div>
+          <div class="hero-visual animate-up">
+            <div class="glow-blob"></div>
+            <img id="hero-main-image" class="hero-cake" src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1000&q=80" alt="Luxury Velvetto Cake" />
+            <div class="hero-overlay-card glass-card">
+              <p class="small">Featured Creation</p>
+              <h3 id="hero-title">Rose Velvet Signature</h3>
+              <p class="gold-text">Starting from ₹3,299</p>
+            </div>
+            <div class="hero-thumbs">
+              <button class="hero-thumb active" data-hero-img="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1000&q=80" data-hero-title="Rose Velvet Signature">
+                <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=300&q=80" alt="Rose Velvet" />
+              </button>
+              <button class="hero-thumb" data-hero-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=80" data-hero-title="Chocolate Pearl Luxe">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=300&q=80" alt="Chocolate Pearl" />
+              </button>
+              <button class="hero-thumb" data-hero-img="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1000&q=80" data-hero-title="Vanilla Gold Bloom">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=300&q=80" alt="Vanilla Gold" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-strip">
+        <div class="container grid cards-3">
+          <article class="glass-card stat-card reveal">
+            <h3 class="gold-text">12K+</h3>
+            <p class="small">Luxury orders delivered</p>
+          </article>
+          <article class="glass-card stat-card reveal">
+            <h3 class="gold-text">4.9/5</h3>
+            <p class="small">Average customer rating</p>
+          </article>
+          <article class="glass-card stat-card reveal">
+            <h3 class="gold-text">24 Hrs</h3>
+            <p class="small">Premium custom support</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title reveal">Featured Cakes</h2>
+          <div class="divider"></div>
+          <div class="grid cards-4">
+            <article class="card reveal">
+              <img class="cake-img" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Rose Gold Wedding Bloom" />
+              <div class="card-body">
+                <p class="small">Wedding Signature</p>
+                <h3>Rose Gold Wedding Bloom</h3>
+                <p class="price">₹4,899</p>
+              </div>
+            </article>
+            <article class="card reveal">
+              <img class="cake-img" src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=900&q=80" alt="Blush Birthday Luxe" />
+              <div class="card-body">
+                <p class="small">Birthday Collection</p>
+                <h3>Blush Birthday Luxe</h3>
+                <p class="price">₹3,299</p>
+              </div>
+            </article>
+            <article class="card reveal">
+              <img class="cake-img" src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?auto=format&fit=crop&w=900&q=80" alt="Designer Marble Crown" />
+              <div class="card-body">
+                <p class="small">Designer Series</p>
+                <h3>Designer Marble Crown</h3>
+                <p class="price">₹6,999</p>
+              </div>
+            </article>
+            <article class="card reveal">
+              <img class="cake-img" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=80" alt="Velvet Anniversary Heart" />
+              <div class="card-body">
+                <p class="small">Anniversary Edition</p>
+                <h3>Velvet Anniversary Heart</h3>
+                <p class="price">₹4,199</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="container">
+          <h2 class="section-title reveal">Curated Categories</h2>
+          <div class="divider"></div>
+          <div class="grid cards-4">
+            <article class="card reveal"><h3>Birthday Cakes</h3><p class="small">Stylish centerpieces for unforgettable birthdays.</p></article>
+            <article class="card reveal"><h3>Wedding Cakes</h3><p class="small">Elegant tiered masterpieces for your big day.</p></article>
+            <article class="card reveal"><h3>Anniversary Cakes</h3><p class="small">Romantic premium designs with refined finishes.</p></article>
+            <article class="card reveal"><h3>Designer Cakes</h3><p class="small">Instagram-worthy concepts crafted by artisans.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="why">
+        <div class="container">
+          <h2 class="section-title reveal">Why Choose Velvetto</h2>
+          <div class="divider"></div>
+          <div class="grid cards-3">
+            <article class="card reveal"><h3>Luxury Ingredients</h3><p class="small">Imported chocolate, Madagascan vanilla, and fresh premium cream.</p></article>
+            <article class="card reveal"><h3>Designer Artistry</h3><p class="small">Every cake is handcrafted with couture-style detailing.</p></article>
+            <article class="card reveal"><h3>Personalized Perfection</h3><p class="small">Custom flavors, sizes, and messages tailored to your event.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="container">
+          <h2 class="section-title reveal">Client Love</h2>
+          <div class="divider"></div>
+          <div class="slider-wrap reveal">
+            <div id="testimonial-track" class="slider-track testimonial-track">
+              <article class="card testimonial-card"><p>"The wedding cake looked like art and tasted heavenly."</p><p class="small">Aarushi M.</p></article>
+              <article class="card testimonial-card"><p>"Best premium cake experience in the city. Stunning finish."</p><p class="small">Nina R.</p></article>
+              <article class="card testimonial-card"><p>"From customization to delivery, every detail felt luxury."</p><p class="small">Kavya S.</p></article>
+              <article class="card testimonial-card"><p>"Our engagement cake became the most shared photo of the night."</p><p class="small">Mira & Ayan</p></article>
+              <article class="card testimonial-card"><p>"Velvetto captured our color palette and mood perfectly."</p><p class="small">Isha T.</p></article>
+            </div>
+            <div class="slider-nav">
+              <button id="testimonial-left" class="btn btn-outline">Prev</button>
+              <button id="testimonial-right" class="btn btn-outline">Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="promo-banner glass-card reveal">
+            <div>
+              <span class="badge">Limited Edition</span>
+              <h2 class="section-title">Rose Pearl Collection</h2>
+              <p class="section-sub">Book handcrafted metallic-finish cakes with floral sugar art for weddings and luxury soirées.</p>
+            </div>
+            <a href="shop.html" data-transition><button class="btn btn-primary">Explore Collection</button></a>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title reveal">Instagram Gallery</h2>
+          <div class="divider"></div>
+          <div class="ig-grid reveal">
+            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=400&q=80" alt="Gallery 1" />
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80" alt="Gallery 2" />
+            <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=400&q=80" alt="Gallery 3" />
+            <img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=400&q=80" alt="Gallery 4" />
+            <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=400&q=80" alt="Gallery 5" />
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=400&q=80" alt="Gallery 6" />
+          </div>
+        </div>
+      </section>
+
+      <section id="stores">
+        <div class="container">
+          <h2 class="section-title reveal">Our Stores</h2>
+          <p class="section-sub reveal">Find Velvetto boutiques near you. Tap a store to open its Google page.</p>
+          <div class="divider"></div>
+          <div id="stores-list" class="grid cards-3 reveal">
+            <article class="card store-card">
+              <div class="card-body">
+                <p class="small">Loading stores from Google...</p>
+              </div>
+            </article>
+          </div>
+          <div id="stores-map" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="newsletter glass-card reveal">
+            <h2 class="section-title">Join The Velvet Club</h2>
+            <p class="section-sub">Get first access to launches, festive menus, and private tasting invites.</p>
+            <div class="newsletter-form">
+              <input class="input" type="email" placeholder="Enter your email" />
+              <button class="btn btn-primary">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h3 class="brand gold-text">Velvetto</h3>
+          <p>Luxury artisanal cakes and desserts for premium celebrations.</p>
+          <div class="socials">
+            <a href="#">IG</a>
+            <a href="#">FB</a>
+            <a href="#">YT</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="shop.html" data-transition>Shop</a>
+            <a href="cart.html" data-transition>Cart</a>
+            <a href="checkout.html" data-transition>Checkout</a>
+          </div>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html" data-transition>Wedding</a>
+            <a href="shop.html" data-transition>Birthday</a>
+            <a href="shop.html" data-transition>Designer</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <p>+1 (555) 214-8890</p>
+            <p>hello@velvetto.com</p>
+            <p>22 Luxe Street, New York</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      window.VELVETTO_MAPS_API_KEY = "";
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
